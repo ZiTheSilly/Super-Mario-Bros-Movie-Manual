@@ -1,0 +1,1 @@
+This Manual for the Super Mario Bros Movie (2023) has a check for every minute of the movie. Every Minute after the first one has the be sent to you first. Once you reach the end of the post credits scene you can goal.
